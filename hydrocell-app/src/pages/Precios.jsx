@@ -7,7 +7,7 @@ export default function Precios() {
     <>
       <section className="pt-[76px] bg-paper border-b border-line">
         <div className="mx-auto max-w-[1200px] px-5 sm:px-8 py-16 sm:py-24 text-center">
-          <Reveal><Eyebrow>Tarifas 2025</Eyebrow></Reveal>
+          <Reveal><Eyebrow>Tarifas 2026</Eyebrow></Reveal>
           <Reveal delay={0.06}>
             <h1 className="text-[clamp(2.2rem,6.5vw,3.4rem)] mt-5 mb-4">{p.heading}</h1>
           </Reveal>

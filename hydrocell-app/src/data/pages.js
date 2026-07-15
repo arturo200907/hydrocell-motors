@@ -221,7 +221,7 @@ export const precios = {
   slug: "/precios",
   navLabel: "Precios",
   heading: "Precios",
-  subtitle: "Tabla de Precios Febrero - Diciembre 2025",
+  subtitle: "Tabla de Precios Actuales 2026",
   table: {
     headers: ["Tiempo", "Tipo de Vehículo", "Descarbonizante", "Precio", "Cantidad HHO"],
     rows: [
