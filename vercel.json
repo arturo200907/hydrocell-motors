@@ -1,0 +1,8 @@
+{
+  "installCommand": "cd hydrocell-app && npm install",
+  "buildCommand": "cd hydrocell-app && npm run build",
+  "outputDirectory": "hydrocell-app/dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
