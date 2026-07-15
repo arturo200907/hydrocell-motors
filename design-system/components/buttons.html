@@ -1,0 +1,35 @@
+<!-- @dsCard group="Componentes" name="Botones" -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Botones — Hydrocell</title>
+<style>
+  :root{--teal:#0a8f8a;--teal-dark:#0a716d;--ink:#17201f;--paper:#f7f6f3;--line-strong:#d6d5cf}
+  *{box-sizing:border-box;margin:0}
+  body{font-family:Inter,system-ui,sans-serif;background:#fff;padding:32px;display:flex;flex-direction:column;gap:24px}
+  .set{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .band{background:var(--teal);padding:24px;border-radius:3px}
+  a{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:.95rem;border-radius:3px;padding:12px 24px;text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap}
+  .primary{background:var(--teal);color:#fff}
+  .primary:hover{background:var(--teal-dark)}
+  .outline{background:#fff;color:var(--ink);border:1px solid var(--line-strong)}
+  .outline:hover{border-color:var(--ink)}
+  .white{background:#fff;color:var(--ink)}
+  .white:hover{background:var(--paper)}
+  .note{font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:var(--teal);font-weight:600}
+  @keyframes cta-nudge{0%,88%,100%{transform:translateX(0)}90%{transform:translateX(-2px)}92%{transform:translateX(2px)}94%{transform:translateX(-2px)}96%{transform:translateX(2px)}98%{transform:translateX(-1px)}}
+  .nudge{animation:cta-nudge 3.6s ease-in-out infinite}
+  @media (prefers-reduced-motion: reduce){.nudge{animation:none}}
+</style>
+</head>
+<body>
+  <div class="note">Primario (acciones de agendar — lleva sacudida .cta-nudge)</div>
+  <div class="set"><a class="primary nudge" href="#">¡Agenda tu servicio ahora!</a><a class="primary" href="#">Agendar cita</a></div>
+  <div class="note">Secundario (outline)</div>
+  <div class="set"><a class="outline" href="#">Servicios</a><a class="outline" href="#">Más información</a></div>
+  <div class="note">Sobre banda teal (blanco)</div>
+  <div class="band set"><a class="white nudge" href="#">¡Agenda por whatsapp!</a></div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!-- @dsCard group="Fundamentos" name="Colores" -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;color:#17201f;background:#fff;padding:32px;-webkit-font-smoothing:antialiased}
+h1{font-size:15px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#0a8f8a;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.sw{border:1px solid #e7e6e1;border-radius:3px;overflow:hidden}
+.chip{height:88px}
+.meta{padding:10px 12px}
+.meta b{display:block;font-size:13px;font-weight:600}
+.meta span{font-size:12px;color:#566360}
+</style>
+</head>
+<body>
+<h1>Paleta Hydrocell</h1>
+<div class="grid">
+  <div class="sw"><div class="chip" style="background:#0a8f8a"></div><div class="meta"><b>Turquesa</b><span>#0a8f8a · acento</span></div></div>
+  <div class="sw"><div class="chip" style="background:#0a716d"></div><div class="meta"><b>Turquesa oscuro</b><span>#0a716d · hover</span></div></div>
+  <div class="sw"><div class="chip" style="background:#17201f"></div><div class="meta"><b>Tinta</b><span>#17201f · texto</span></div></div>
+  <div class="sw"><div class="chip" style="background:#566360"></div><div class="meta"><b>Tinta suave</b><span>#566360 · secundario</span></div></div>
+  <div class="sw"><div class="chip" style="background:#f7f6f3"></div><div class="meta"><b>Paper</b><span>#f7f6f3 · fondo</span></div></div>
+  <div class="sw"><div class="chip" style="background:#fff;border-bottom:1px solid #e7e6e1"></div><div class="meta"><b>Blanco</b><span>#ffffff · base</span></div></div>
+  <div class="sw"><div class="chip" style="background:#e7e6e1"></div><div class="meta"><b>Línea</b><span>#e7e6e1 · bordes</span></div></div>
+</div>
+</body>
+</html>

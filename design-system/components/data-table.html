@@ -1,0 +1,33 @@
+<!-- @dsCard group="Componentes" name="Tabla de datos" -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabla de datos — Hydrocell</title>
+<style>
+  :root{--teal:#0a8f8a;--ink:#17201f;--ink-soft:#566360;--paper:#f7f6f3;--line:#e7e6e1}
+  *{box-sizing:border-box;margin:0}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;padding:32px}
+  .tw{overflow-x:auto;border:1px solid var(--line);border-radius:3px}
+  table{width:100%;min-width:560px;border-collapse:collapse;font-size:.92rem}
+  th{background:var(--paper);text-align:left;font-weight:600;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:14px 16px;border-bottom:1px solid var(--line);white-space:nowrap}
+  td{padding:14px 16px;border-bottom:1px solid var(--line);color:var(--ink-soft);font-variant-numeric:tabular-nums;vertical-align:top}
+  tr:last-child td{border-bottom:0}
+  td:first-child{font-weight:500;color:var(--ink)}
+  .hl{font-weight:600;color:var(--teal)}
+</style>
+</head>
+<body>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Item</th><th>Antes</th><th>Después 10 min</th><th>20 min</th><th>Después</th><th>Reducción de Emisiones</th></tr></thead>
+      <tbody>
+        <tr><td>CO (%)</td><td class="hl">0.66</td><td>0.37</td><td>0.38</td><td class="hl">0.17</td><td class="hl">74%</td></tr>
+        <tr><td>HC (ppm)</td><td class="hl">414</td><td>417</td><td>145</td><td class="hl">99</td><td class="hl">76%</td></tr>
+        <tr><td>NOₓ (ppm)</td><td class="hl">73</td><td>89</td><td>71</td><td class="hl">18</td><td class="hl">75%</td></tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

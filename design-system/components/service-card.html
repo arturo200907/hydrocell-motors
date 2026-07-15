@@ -1,0 +1,46 @@
+<!-- @dsCard group="Componentes" name="Tarjeta de servicio" -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarjeta de servicio — Hydrocell</title>
+<style>
+  :root{--teal:#0a8f8a;--ink:#17201f;--ink-soft:#566360;--paper:#f7f6f3;--line:#e7e6e1}
+  *{box-sizing:border-box;margin:0}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;padding:32px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));border:0;gap:0;max-width:760px}
+  .wrap{border-top:1px solid var(--line);border-left:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr}
+  article{background:#fff;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px;display:flex;flex-direction:column;transition:background .2s}
+  article:hover{background:var(--paper)}
+  .img{aspect-ratio:16/10;border-radius:3px;margin-bottom:24px;background:linear-gradient(135deg,#e7e6e1,#d6d5cf);display:flex;align-items:center;justify-content:center;color:var(--ink-soft);font-size:.8rem}
+  .tag{font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+  h3{font-weight:600;letter-spacing:-0.021em;font-size:1.2rem;margin-bottom:12px}
+  p{color:var(--ink-soft);font-size:.95rem;flex:1}
+  .link{margin-top:20px;display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:.9rem;color:var(--ink);text-decoration:none;width:fit-content}
+  .link svg{width:16px;height:16px;stroke:var(--teal);transition:transform .2s}
+  .link:hover svg{transform:translateX(4px)}
+  .cta{background:var(--ink);border-color:var(--ink);color:#fff;justify-content:center}
+  .cta h3{color:#fff;font-size:1.3rem}
+  .cta p{color:rgba(255,255,255,.7);flex:0}
+  .btn{display:inline-flex;font-weight:500;font-size:.95rem;background:var(--teal);color:#fff;padding:12px 24px;border-radius:3px;text-decoration:none;width:fit-content;margin-top:24px}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <article>
+      <div class="img">[ foto del servicio ]</div>
+      <span class="tag">Hidrógeno</span>
+      <h3>Descarbonización de Motores</h3>
+      <p>Ofrecemos una descarbonización efectiva del motor de su vehículo mediante tecnología de hidrógeno, aumentando su eficiencia y reduciendo las emisiones contaminantes.</p>
+      <a class="link" href="#">Más información
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </article>
+    <article class="cta">
+      <h3>¿Listo para agendar?</h3>
+      <p>Reserva tu servicio de descarbonización con hidrógeno hoy mismo.</p>
+      <a class="btn" href="#">¡Agenda tu servicio ahora!</a>
+    </article>
+  </div>
+</body>
+</html>

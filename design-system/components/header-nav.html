@@ -1,0 +1,47 @@
+<!-- @dsCard group="Componentes" name="Header + navegación con dropdown" -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Header — Hydrocell</title>
+<style>
+  :root{--teal:#0a8f8a;--teal-dark:#0a716d;--ink:#17201f;--ink-soft:#566360;--paper:#f7f6f3;--line:#e7e6e1}
+  *{box-sizing:border-box;margin:0}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);padding:24px;min-height:320px}
+  header{background:#fff;border-bottom:1px solid var(--line);height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 32px}
+  .logo{font-weight:700;letter-spacing:.02em}
+  .logo b{color:var(--teal)}
+  nav{display:flex;gap:32px;align-items:center}
+  nav a{font-size:.9rem;color:var(--ink-soft);text-decoration:none;transition:color .2s}
+  nav a:hover{color:var(--ink)}
+  .dd{position:relative}
+  .dd>a::after{content:" ▾";font-size:.7em}
+  .menu{position:absolute;left:0;top:100%;margin-top:4px;min-width:230px;background:#fff;border:1px solid var(--line);border-radius:3px;padding:8px 0}
+  .menu a{display:block;padding:10px 20px}
+  .menu a:hover{background:var(--paper)}
+  .btn{display:inline-flex;font-weight:500;font-size:.9rem;background:var(--teal);color:#fff;padding:10px 20px;border-radius:3px;text-decoration:none;transition:background .2s}
+  .btn:hover{background:var(--teal-dark)}
+</style>
+</head>
+<body>
+  <header>
+    <span class="logo">HYDRO<b>CELL</b></span>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Quienes somos</a>
+      <span class="dd"><a href="#">Servicios</a>
+        <span class="menu">
+          <a href="#">Descarbonización</a>
+          <a href="#">Análisis de gases</a>
+          <a href="#">Limpieza aceleración</a>
+          <a href="#">Desinfección interna</a>
+        </span>
+      </span>
+      <a href="#">Precios</a>
+      <a href="#">Contacto</a>
+    </nav>
+    <a class="btn" href="#">Agendar cita</a>
+  </header>
+</body>
+</html>

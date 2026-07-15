@@ -1,0 +1,13 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sun, 12 Jul 2026 22:46:25 at https://hydrocell.now.site/home +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://hydrocell.now.site/home -O1 "C:\Users\Arturo\Documents\Hydrocell\Hydrocell motors\pagina_web_original" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+22:46:39	Error: 	"The specified blob does not exist." (404) at link https://inigoappdata.blob.core.windows.net/tempfilespace/LandingPagePictures/f39fb21d-7032-4bce-8f78-c10f0207bdf5_638881941801607785_.png (from https://hydrocell.now.site/home)
+22:46:49	Error: 	"The specified blob does not exist." (404) at link https://inigoappdata.blob.core.windows.net/tempfilespace/LandingPagePictures/9efbd22a-e12b-44a5-b1aa-9f70792b35d1_638881941049149088_.png (from https://hydrocell.now.site/home)
+
+HTTrack Website Copier/3.49-2 mirror complete in 27 seconds : 27 links scanned, 23 files written (10908024 bytes overall) [2639210 bytes received at 97748 bytes/sec], 10602868 bytes transferred using HTTP compression in 15 files, ratio 21%, 2.3 requests per connection
+(2 errors, 0 warnings, 0 messages)

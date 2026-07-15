@@ -1,0 +1,27 @@
+<!-- @dsCard group="Componentes" name="Grilla de tarjetas con separadores" -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grilla de tarjetas — Hydrocell</title>
+<style>
+  :root{--teal:#0a8f8a;--ink:#17201f;--ink-soft:#566360;--paper:#f7f6f3;--line:#e7e6e1}
+  *{box-sizing:border-box;margin:0}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;padding:32px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);max-width:760px}
+  article{background:#fff;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px;transition:background .2s}
+  article:hover{background:var(--paper)}
+  .n{font-size:.8rem;font-weight:600;color:var(--teal);font-variant-numeric:tabular-nums}
+  h3{font-weight:600;letter-spacing:-0.021em;font-size:1.2rem;margin:12px 0}
+  p{color:var(--ink-soft);font-size:.95rem}
+</style>
+</head>
+<body>
+  <div class="grid">
+    <article><span class="n">01</span><h3>Respeto</h3><p>Reflejado en la atención y trato hacia clientes, empleados y toda persona que interactúe con nosotros.</p></article>
+    <article><span class="n">02</span><h3>Honestidad</h3><p>Presente en cada una de nuestras acciones y procesos internos y externos.</p></article>
+    <article><span class="n">03</span><h3>Excelencia</h3><p>Nos comprometemos a hacer las cosas bien, con calidad y siempre pensando en el cliente.</p></article>
+  </div>
+</body>
+</html>

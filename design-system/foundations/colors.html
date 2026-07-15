@@ -1,0 +1,39 @@
+<!-- @dsCard group="Fundamentos" name="Colores" -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colores — Hydrocell</title>
+<style>
+  :root{
+    --teal:#0a8f8a; --teal-dark:#0a716d; --ink:#17201f; --ink-soft:#566360;
+    --muted:#8a9793; --paper:#f7f6f3; --line:#e7e6e1; --line-strong:#d6d5cf;
+    --whatsapp:#25d366;
+  }
+  *{box-sizing:border-box;margin:0}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;padding:32px;line-height:1.6}
+  h1{font-size:1.1rem;font-weight:600;letter-spacing:-0.021em;margin-bottom:20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+  .sw{border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+  .chip{height:72px}
+  .meta{padding:10px 12px}
+  .meta b{display:block;font-size:.8rem;font-weight:600}
+  .meta span{font-size:.72rem;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+  <h1>Paleta — un solo acento sobre neutros cálidos</h1>
+  <div class="grid">
+    <div class="sw"><div class="chip" style="background:#0a8f8a"></div><div class="meta"><b>teal (acento)</b><span>#0a8f8a</span></div></div>
+    <div class="sw"><div class="chip" style="background:#0a716d"></div><div class="meta"><b>teal-dark (hover)</b><span>#0a716d</span></div></div>
+    <div class="sw"><div class="chip" style="background:#17201f"></div><div class="meta"><b>ink (texto)</b><span>#17201f</span></div></div>
+    <div class="sw"><div class="chip" style="background:#566360"></div><div class="meta"><b>ink-soft</b><span>#566360</span></div></div>
+    <div class="sw"><div class="chip" style="background:#8a9793"></div><div class="meta"><b>muted</b><span>#8a9793</span></div></div>
+    <div class="sw"><div class="chip" style="background:#f7f6f3;border-bottom:1px solid var(--line)"></div><div class="meta"><b>paper (fondo)</b><span>#f7f6f3</span></div></div>
+    <div class="sw"><div class="chip" style="background:#e7e6e1"></div><div class="meta"><b>line (hairline)</b><span>#e7e6e1</span></div></div>
+    <div class="sw"><div class="chip" style="background:#d6d5cf"></div><div class="meta"><b>line-strong</b><span>#d6d5cf</span></div></div>
+    <div class="sw"><div class="chip" style="background:#25d366"></div><div class="meta"><b>WhatsApp (solo flotante)</b><span>#25d366</span></div></div>
+  </div>
+</body>
+</html>
