@@ -38,7 +38,7 @@ export const hero = {
   subtitle: "Mejoramos tu motor, el planeta y tu bolsillo te lo agradecen",
   primaryCta: "¡Agenda tu servicio ahora!",
   secondaryCta: "Servicios",
-  trust: ["Tecnología de hidrógeno", "Seguro y eficaz", "Medellín, Itagüí y Bogotá"],
+  trust: ["Tecnología de hidrógeno", "Seguro y eficaz", "Medellín, Rionegro, Itagüí y Bogotá"],
 };
 
 export const stats = [
@@ -210,17 +210,17 @@ export const locations = [
     map: "Cl. 50 # 20 48, Bogotá, Colombia",
   },
   {
-    name: "EDS Primax, Medellín",
-    address: "Cra. 47 #64a-125, EDS Primax, Medellín, Antioquia",
-    // Google geocodifica mal "Cra. 47 #64a-125" (la lleva al barrio Andalucía),
-    // así que el punto va fijo: Carrera 47 entre las calles 64 y 65, la cuadra
-    // que corresponde a esa nomenclatura. `zoom` acerca el mapa al ir por
-    // coordenadas en vez de por dirección.
-    map: "6.2599,-75.5588",
+    name: "Hydrocell Rionegro",
+    address: "Cra. 47 #64a-125, EDS Primax, Rionegro, Antioquia",
+    // Punto que Google resuelve para la EDS Primax de esa dirección en
+    // Rionegro; se fija por coordenadas para que el mapa muestre el pin sobre
+    // la estación (buscando solo la dirección, Google cae en el centro del
+    // municipio). `zoom` acerca el mapa al ir por coordenadas.
+    map: "6.1627559,-75.3676006",
     zoom: 17,
   },
   {
-    name: "Itagüí",
+    name: "Hydrocell del sur",
     address: "Cra. 50A #45-46, Itagüí, Antioquia",
     map: "Cra. 50A #45-46, Itagüí, Antioquia, Colombia",
   },

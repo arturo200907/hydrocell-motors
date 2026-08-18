@@ -35,7 +35,7 @@ export default function Contact() {
           </Reveal>
           <Reveal delay={0.06}>
             <p className="text-ink-soft text-[1.05rem] max-w-xl mx-auto sm:mx-0">
-              Encuéntranos en nuestras sedes de Medellín, Itagüí y Bogotá. Agenda tu cita y acércate a la más cercana.
+              Encuéntranos en nuestras sedes de Medellín, Rionegro, Itagüí y Bogotá. Agenda tu cita y acércate a la más cercana.
             </p>
           </Reveal>
         </div>

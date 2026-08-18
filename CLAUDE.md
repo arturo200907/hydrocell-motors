@@ -9,7 +9,7 @@
 
 **Hydrocell** — empresa de **descarbonización de motores** con tecnología de hidrógeno.
 - Fundada en **Medellín en 2013**.
-- Sedes: **Medellín (Conquistadores, Castilla, Norte, EDS Primax), Itagüí y Bogotá**.
+- Sedes: **Medellín (Conquistadores, Castilla, Norte), Rionegro, Itagüí y Bogotá**.
 - Contacto principal: **WhatsApp +57 314 703 0001**.
 - Paleta de marca: **blanco predominante + turquesa `#00b9b5` + verde `#4ebd8d`**.
 
@@ -141,3 +141,4 @@ npm run preview   # servir el build (http://localhost:4173)
 - **Textos derivados actualizados:** stat "4 Ubicaciones en Colombia" → **6**; chip del hero "Medellín y Bogotá" → "Medellín, Itagüí y Bogotá"; subtítulo de Contacto y línea inferior del footer, igual. Ninguna de esas cadenas viene de `home.md` (verificado), así que no toca la regla verbatim.
 - **Página Precios:** las 2 direcciones nuevas se añadieron a `p.addresses` en `pages.js` (la grilla pasa de 4 a 6 tarjetas) para que no quede desactualizada respecto a Contacto. Es una **adición**, no una edición del texto original del `codeSnippet`.
 - Verificado: `npm run lint` (oxlint) limpio, `npm run build` OK (**JS 135.43 KB gzip · CSS 6.54 KB gzip**), los 6 mapas cargan con pin en escritorio (1440px) y móvil (390px), sin overflow horizontal, y la página `/precios` lista las 6 direcciones.
+- **Nombres de las sedes nuevas + corrección de ciudad:** "EDS Primax, Medellín" → **Hydrocell Rionegro** y "Itagüí" → **Hydrocell del sur** (nombres dados por el negocio). El nombre destapó que `Cra. 47 #64a-125` **no es de Medellín sino de Rionegro** — por eso Google no la encontraba. Corregidas la dirección (`…, EDS Primax, Rionegro, Antioquia`) y el pin: `6.1627559,-75.3676006`, que es lo que Google resuelve para la EDS Primax de esa dirección (verificado: el mapa cae sobre la estación, en Carrera 47 con Calle 64). Actualizados también el chip del hero, el subtítulo de Contacto, el pie del footer y la dirección en la página Precios.

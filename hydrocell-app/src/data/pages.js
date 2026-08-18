@@ -252,7 +252,7 @@ export const precios = {
     "Cra. 72b #N° 94 - 21, Medellín, Antioquia, Colombia",
     "Cl. 103g #64d-49, Medellín, Antioquia, Colombia",
     "Calle 50 n 20- 48, Medellín, Antioquia, Colombia",
-    "Carrera 47 # 64A - 125, EDS Primax, Medellín, Antioquia, Colombia",
+    "Carrera 47 # 64A - 125, EDS Primax, Rionegro, Antioquia, Colombia",
     "Carrera 50A # 45 - 46, Itagüí, Antioquia, Colombia",
   ],
 };
