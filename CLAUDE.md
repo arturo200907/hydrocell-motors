@@ -9,7 +9,7 @@
 
 **Hydrocell** — empresa de **descarbonización de motores** con tecnología de hidrógeno.
 - Fundada en **Medellín en 2013**.
-- Sedes: **Medellín (Conquistadores, Castilla, Norte) y Bogotá**.
+- Sedes: **Medellín (Conquistadores, Castilla, Norte, EDS Primax), Itagüí y Bogotá**.
 - Contacto principal: **WhatsApp +57 314 703 0001**.
 - Paleta de marca: **blanco predominante + turquesa `#00b9b5` + verde `#4ebd8d`**.
 
@@ -132,3 +132,12 @@ npm run preview   # servir el build (http://localhost:4173)
 - **WhatsApp flotante — tamaño ajustado en escritorio:** `sm:w-24 sm:h-24` (96px) → `sm:w-20 sm:h-20` (80px), ícono `sm:w-14 sm:h-14` → `sm:w-12 sm:h-12`. Tamaño en móvil sin cambios (72px).
 - **Fix ícono de WhatsApp:** el `WhatsappIcon` en `ui.jsx` usaba un path SVG hecho a mano con curvas mal formadas (el auricular se veía deformado, sobre todo al agrandar el botón flotante). Reemplazado por el glyph oficial verificado de **Simple Icons** (`cdn.simpleicons.org/whatsapp`, misma fuente que los logos de marcas). Verificado visualmente con Playwright (`npx playwright`, ya que `chromium-cli` no estaba disponible en este entorno): screenshot del botón confirma el logo correcto, sin errores de consola.
 - **Stats actualizadas:** "2013 Año de fundación en Medellín" → **"+13 Años de experiencia"**; "5 Servicios especializados" → **"+14.000 Vehículos mejorados con nuestros servicios"**. "4 Ubicaciones en Colombia" sin cambios. `Stats.jsx`: `Counter` ahora acepta `prefix` (antepone "+") y formatea el número con `toLocaleString("es-CO")` (separador de miles "14.000").
+
+### 2026-08-17
+- **Dos sedes nuevas (6 en total):** agregadas a `locations` en `content.js`, con lo que aparecen automáticamente en los mapas de **Contacto** (home) y en la columna **Ubicaciones** del footer:
+  - **EDS Primax, Medellín** — `Cra. 47 #64a-125`.
+  - **Itagüí** — `Cra. 50A #45-46`.
+- **Mapa con zoom opcional:** `Contact.jsx` → `mapSrc(q, zoom)` añade `&z=` solo si la sede trae `zoom`. Necesario porque la sede Primax se ubica **por coordenadas**: Google geocodifica mal `Cra. 47 #64a-125` (la manda al barrio Andalucía, interpretándola como "Cra. 47 #106-64"), así que el punto va fijo en `6.2599,-75.5588` — Carrera 47 entre calles 64 y 65, la cuadra que corresponde a esa nomenclatura. Las demás sedes siguen resolviéndose por dirección. **Pendiente:** confirmar con el negocio el pin exacto de la Primax (y si la dirección es de Medellín, que es lo que se asumió al no venir la ciudad).
+- **Textos derivados actualizados:** stat "4 Ubicaciones en Colombia" → **6**; chip del hero "Medellín y Bogotá" → "Medellín, Itagüí y Bogotá"; subtítulo de Contacto y línea inferior del footer, igual. Ninguna de esas cadenas viene de `home.md` (verificado), así que no toca la regla verbatim.
+- **Página Precios:** las 2 direcciones nuevas se añadieron a `p.addresses` en `pages.js` (la grilla pasa de 4 a 6 tarjetas) para que no quede desactualizada respecto a Contacto. Es una **adición**, no una edición del texto original del `codeSnippet`.
+- Verificado: `npm run lint` (oxlint) limpio, `npm run build` OK (**JS 135.43 KB gzip · CSS 6.54 KB gzip**), los 6 mapas cargan con pin en escritorio (1440px) y móvil (390px), sin overflow horizontal, y la página `/precios` lista las 6 direcciones.

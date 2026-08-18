@@ -1,8 +1,8 @@
 import { contactHeading, locations, WHATSAPP_URL } from "../data/content";
 import { Reveal, Eyebrow, PinIcon } from "./ui";
 
-const mapSrc = (q) =>
-  `https://www.google.com/maps?q=${encodeURIComponent(q)}&output=embed`;
+const mapSrc = (q, zoom) =>
+  `https://www.google.com/maps?q=${encodeURIComponent(q)}${zoom ? `&z=${zoom}` : ""}&output=embed`;
 
 export default function Contact() {
   return (
@@ -35,7 +35,7 @@ export default function Contact() {
           </Reveal>
           <Reveal delay={0.06}>
             <p className="text-ink-soft text-[1.05rem] max-w-xl mx-auto sm:mx-0">
-              Encuéntranos en nuestras sedes de Medellín y Bogotá. Agenda tu cita y acércate a la más cercana.
+              Encuéntranos en nuestras sedes de Medellín, Itagüí y Bogotá. Agenda tu cita y acércate a la más cercana.
             </p>
           </Reveal>
         </div>
@@ -46,7 +46,7 @@ export default function Contact() {
               <article className="border-r border-b border-line flex flex-col h-full">
                 <iframe
                   title={`Mapa ${l.name}`}
-                  src={mapSrc(l.map)}
+                  src={mapSrc(l.map, l.zoom)}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                   className="w-full h-[280px] border-0"

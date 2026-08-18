@@ -40,7 +40,7 @@ export default function Footer() {
 
         <div className="pt-6 flex flex-wrap justify-between gap-3 text-white/40 text-[0.82rem]">
           <span>© {year} HYDROCELL. Todos los derechos reservados.</span>
-          <span>Descarbonización de Motores · Medellín · Bogotá</span>
+          <span>Descarbonización de Motores · Medellín · Itagüí · Bogotá</span>
         </div>
       </div>
     </footer>

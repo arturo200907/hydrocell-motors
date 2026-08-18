@@ -38,13 +38,13 @@ export const hero = {
   subtitle: "Mejoramos tu motor, el planeta y tu bolsillo te lo agradecen",
   primaryCta: "¡Agenda tu servicio ahora!",
   secondaryCta: "Servicios",
-  trust: ["Tecnología de hidrógeno", "Seguro y eficaz", "Medellín y Bogotá"],
+  trust: ["Tecnología de hidrógeno", "Seguro y eficaz", "Medellín, Itagüí y Bogotá"],
 };
 
 export const stats = [
   { value: 14000, prefix: "+", label: "Vehículos mejorados con nuestros servicios" },
   { value: 13, prefix: "+", label: "Años de experiencia" },
-  { value: 4, plain: true, label: "Ubicaciones en Colombia" },
+  { value: 6, plain: true, label: "Ubicaciones en Colombia" },
 ];
 
 // Marcas que han confiado en Hydrocell (carrusel antes de Servicios).
@@ -208,5 +208,20 @@ export const locations = [
     name: "Bogotá",
     address: "Calle 50 n 20- 48  Galerias, Bogotá D.C.",
     map: "Cl. 50 # 20 48, Bogotá, Colombia",
+  },
+  {
+    name: "EDS Primax, Medellín",
+    address: "Cra. 47 #64a-125, EDS Primax, Medellín, Antioquia",
+    // Google geocodifica mal "Cra. 47 #64a-125" (la lleva al barrio Andalucía),
+    // así que el punto va fijo: Carrera 47 entre las calles 64 y 65, la cuadra
+    // que corresponde a esa nomenclatura. `zoom` acerca el mapa al ir por
+    // coordenadas en vez de por dirección.
+    map: "6.2599,-75.5588",
+    zoom: 17,
+  },
+  {
+    name: "Itagüí",
+    address: "Cra. 50A #45-46, Itagüí, Antioquia",
+    map: "Cra. 50A #45-46, Itagüí, Antioquia, Colombia",
   },
 ];
