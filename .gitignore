@@ -17,3 +17,12 @@ Thumbs.db
 
 # Claude Code (config local de esta máquina)
 .claude/settings.local.json
+.vercel
+.env*
+
+# Archivos de Claude y copias del sitio viejo (solo locales)
+.agents/
+.claude/
+CLAUDE.md
+skills-lock.json
+*.whtt
